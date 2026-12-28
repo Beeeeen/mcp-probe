@@ -1,5 +1,7 @@
 # mcp-probe
 
+> **Moved.** This is now `npx mcp-wtf test`, in [mcp-wtf](https://github.com/Beeeeen/mcp-wtf). This repository is archived. Existing workflows keep working; new ones should use `Beeeeen/mcp-wtf/actions/test@v0.3.0`.
+
 **Conformance and robustness tests for MCP servers. Built to run in CI.**
 
 [![CI](https://github.com/Beeeeen/mcp-probe/actions/workflows/ci.yml/badge.svg)](https://github.com/Beeeeen/mcp-probe/actions/workflows/ci.yml)
